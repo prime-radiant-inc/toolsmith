@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "tool": "everyharness@1.0.1",
+  "tool": "everyharness@1.1.1",
   "files": {
     ".agents/plugins/marketplace.json": {
       "sha256": "27c89263883d457968a57de290e1f7441aecdecec6447923a3ce62e9757536bc"
@@ -36,7 +36,7 @@
       "sha256": "7e4590fb7459bc6c12a4cff2a6df3d5666837631663f8fb5ef0da8a886f63a8d"
     },
     ".opencode/plugins/toolsmith.js": {
-      "sha256": "ff92c84dedade884b9c52a589e2a7718158d2fcd81a2674906982cb821924ba2"
+      "sha256": "964c09c12565197bfd48f8dfa61c47cb7384b76742c740eb8a26bdc5053b966e"
     },
     ".pi/extensions/toolsmith.ts": {
       "sha256": "3a05a5467e7bacacca4510d72f5fab0109dc5c1e0fc9571a32ced16c416b4ffb"
